@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "1.2.6",
-  "apkUrl": "https://github.com/heshanga/Rdmns-Flutter/releases/download/v1.2.6/app-release.apk",
-  "releaseNotes": "Rdmns v1.2.6: Fixes the app closing on start on 32-bit phones.",
+  "versionCode": 27,
+  "versionName": "1.2.7",
+  "apkUrl": "https://github.com/heshanga/Rdmns-Flutter/releases/download/v1.2.7/app-release.apk",
+  "releaseNotes": "Rdmns v1.2.7: Works on 32-bit phones and on emulators such as LDPlayer.",
   "forceUpdate": true
 }

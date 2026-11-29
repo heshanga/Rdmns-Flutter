@@ -20,8 +20,16 @@ android {
         applicationId "xyz.hesn.rdmns"
         minSdk 24
         targetSdk 36
-        versionCode 26
-        versionName "1.2.6"
+        versionCode 27
+        versionName "1.2.7"
+
+        // ARM only. Some plugins also ship x86/x86_64 libraries; if those are packaged,
+        // x86 emulators (LDPlayer, BlueStacks, Nox) pick the x86_64 folder, find no
+        // libflutter.so there and crash on start. Without them they run the ARM build
+        // through their built-in ARM translation.
+        ndk {
+            abiFilters "armeabi-v7a", "arm64-v8a"
+        }
     }
 
     compileOptions {
